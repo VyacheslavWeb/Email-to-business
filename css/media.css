@@ -1,0 +1,860 @@
+@media (max-width: 1770px) {
+    /* Hero */
+    .hero__img {
+        width: 505px;
+        height: 500px;
+    }
+}
+
+@media (max-width: 1440px) {
+    /* Hero */
+    .hero__img {
+        top: 120px;
+        right: 150px;
+        width: 445px;
+        height: 440px;
+    }
+}
+
+@media (max-width: 1200px) {
+    /* Header */
+    .header-right__phone {
+        display: none;
+    }
+
+    /* Hero */
+    .hero-section {
+        padding: 120px 0 60px;
+    }
+
+    .hero__img {
+        top: 80px;
+        right: 80px;
+        width: 405px;
+        height: 400px;
+    }
+
+    /* Reviews */
+    .reviews__inner {
+        grid-template-columns: 1fr;
+    }
+
+    .reviews__img {
+        display: none;
+    }
+
+    .reviews__info {
+        width: 100%;
+        max-width: 900px;
+    }
+
+    .reviews__cards {
+        gap: 25px;
+    }
+
+    /* Team */
+    .team-section {
+        padding: 80px 0;
+    }
+    
+    .team__img {
+        width: 500px;
+        height: 470px;
+    }
+
+    /* We */
+    .we__inner {
+        gap: 32px;
+    }
+
+    /* Cases */
+    .cases__list {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    /* Cards */
+    .cards-row {
+        grid-template-columns: 1fr;
+    }
+
+    .big-card, .card {
+        align-items: start;
+    }
+
+    .big-card__list, .card__list {
+        margin-bottom: 40px;
+    }
+
+    .card__btns, .big-card__btns {
+        justify-content: start;
+    }
+
+    .card__img, .big-card__img {
+        display: none;
+    }
+}
+
+@media (max-width: 1024px) {
+    /* Hero */
+    .hero-section {
+        padding: 100px 0 60px;
+    }
+
+    .hero__btns {
+        margin-bottom: 60px;
+    }
+
+    .hero__item {
+        padding: 20px 28px;
+    }
+
+    .hero__img {
+        display: none;
+    }
+
+    /* Team */
+    .team-section {
+        padding: 60px 0;
+    }
+
+    .team__img {
+        display: none;
+    }
+
+    .team__info, .team__list {
+        max-width: 100%;
+    }
+
+    /* Footer */
+    .footer {
+        padding: 50px 0;
+    }
+
+    .footer__title {
+        margin-bottom: 15px;
+        font-size: 32px;
+    }
+
+    .footer__text {
+        margin-bottom: 22px;
+        font-size: 16px;
+    }
+
+    .footer-wrapper {
+        padding: 30px 30px 10px;
+    }
+}
+
+@media (max-width: 960px) {
+    /* Header */
+    .header__container {
+        gap: 16px;
+    }
+
+    .header-right {
+        display: none;
+    }
+
+    /* Hero */
+    .hero__list {
+        gap: 16px;
+    }
+
+    .hero__item {
+        padding: 15px 24px;
+        gap: 15px;
+        border-radius: 20px;
+    }
+
+    .hero__item-title {
+        font-size: 22px;
+    }
+
+    .hero__item-text {
+        font-size: 16px;
+    }
+
+    /* We */
+    .we__inner {
+        flex-direction: column;
+        gap: 64px;
+    }
+
+    .we-left {
+        align-items: center;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .we-left__list {
+        align-items: center;
+        margin: 0 auto;
+        gap: 20px;
+    }
+
+    .we-right, .we-right__title, .we-right__text {
+        max-width: 100%;
+        text-align: center;
+    }
+
+    .we-right {
+        align-items: center;
+        max-width: 470px;
+        margin: 0 auto;
+        gap: 15px;
+    }
+
+    .we-right__form {
+        max-width: 470px;
+    }
+
+    /* Cases */
+    .cases__title {
+        font-size: 32px;
+    }
+}
+
+@media (max-width: 840px) {
+    /* Header */
+    .header__nav {
+        display: none;
+    }
+
+    .header-right {
+        display: flex;
+    }
+
+    .header__logo > img {
+        width: 160px;
+        height: 55px;
+    }
+
+    /* Hero */
+    .hero-section {
+        padding: 80px 0 40px;
+    }
+
+    .hero__title {
+        margin-bottom: 15px;
+        font-size: 46px;
+    }
+
+    .hero__text {
+        margin-bottom: 30px;
+    }
+
+    .hero__btns {
+        margin-bottom: 30px;
+    }
+
+    .hero__list {
+        display: none;
+    }
+
+    /* Cases */
+    .cases-section {
+        padding: 50px 0;
+    }
+
+    .cases__title {
+        margin-bottom: 10px;
+        font-size: 30px;
+    }
+
+    .cases__text {
+        margin-bottom: 25px;
+        font-size: 16px;
+    }
+    
+    .cases__item-img {
+        margin-bottom: 10px;
+    }
+
+    .cases__item-title {
+        margin-bottom: 12px;
+        font-size: 20px;
+    }
+
+    .cases__item-text {
+        margin-bottom: 20px;
+    }
+
+    .cases__item-text {
+        font-size: 14px;
+    }
+
+    .cases__item-btn {
+        font-size: 16px;
+    }
+
+    /* Footer */
+    .footer__title {
+        font-size: 30px;
+    }
+}
+
+@media (max-width: 720px) {
+    /* Cards */
+    .big-card, .card {
+        padding: 20px;
+    }
+
+    /* Cases */
+    .cases__item {
+        padding: 0 10px 20px;
+    }
+
+    .cases__item-title {
+        margin-bottom: 8px;
+        font-size: 18px;
+    }
+
+    /* Footer */
+    .footer__title {
+        margin-bottom: 12px;
+        font-size: 28px;
+    }
+
+    .footer__text {
+        margin-bottom: 18px;
+        font-size: 14px;
+    }
+
+    .footer-wrapper {
+        padding: 25px 25px 10px;
+        gap: 20px;
+    }
+
+    .footer-wrapper__left, .footer-wrapper__right {
+        gap: 35px;
+    }
+
+    .footer-wrapper__block {
+        gap: 16px;
+    }
+
+    .footer-wrapper__list {
+        gap: 12px;
+    }
+
+    .footer-wrapper__consult-btn {
+        margin: auto 0 10px;
+        padding: 16px 26px;
+        font-size: 16px;
+    }
+
+    .footer-wrapper__img {
+        width: 240px;
+        height: 200px;
+    }
+}
+
+@media (max-width: 640px) {
+    /* Hero */
+    .hero__title {
+        font-size: 36px;
+        width: 100%;
+        max-width: 480px;
+    }
+
+    .hero__text {
+        font-size: 16px;
+        width: 100%;
+        max-width: 560px;
+        margin-bottom: 25px;
+    }
+
+    .hero__btns {
+        gap: 10px;
+    }
+
+    .hero__consult-btn, .hero__question-btn {
+        font-size: 16px;
+    }
+
+    .hero__consult-btn {
+        padding: 18px 26px;
+    }
+
+    .hero__question-btn {
+        padding: 8px 25px;
+    }
+
+    /* Card */
+    .cards-section {
+        padding: 60px 0 80px;
+    }
+
+    .big-card__title, .card__title {
+        margin-bottom: 20px;
+        font-size: 28px;
+    }
+    
+    .big-card__text, .card__text, .big-card__item, .card__item {
+        font-size: 16px;
+    }
+
+    .big-card__text, .card__text {
+        margin-bottom: 15px;
+    }
+
+    .big-card__list, .card__list {
+        margin-bottom: 30px;
+    }
+
+    .big-card__btns, .card__btns {
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    /* Reviews */
+    .reviews-section {
+        padding-top: 40px;
+    }
+
+    .reviews__cards {
+        gap: 12px;
+    }
+
+    /* Team */
+    .team-section {
+        padding: 40px 0;
+    }
+
+    .team__title {
+        margin-bottom: 20px;
+        font-size: 32px;
+    }
+
+    .team__text {
+        margin-bottom: 16px;
+        font-size: 16px;
+    }
+
+    .team__list {
+        gap: 12px;
+    }
+
+    .team__item {
+        font-size: 16px;
+    }
+
+    /* We */
+    .we__inner {
+        gap: 52px;
+    }
+
+    .we-left {
+        gap: 15px;
+    }
+
+    .we-left__title, .we-right__title {
+        font-size: 32px;
+    }
+
+    .we-left__item > span, .we-right__text {
+        text-align: center;
+        font-size: 16px;
+    }
+
+    .we-left__list {
+        gap: 15px;
+    }
+
+    .we-left__item-img {
+        display: none;
+    }
+
+    /* Cases */
+    .cases__list {
+        grid-template-columns: 1fr;
+    }
+
+    .cases__item {
+        padding: 0 20px 30px;
+    }
+
+    .cases__item-title {
+        font-size: 22px;
+    }
+
+    .cases__item-text {
+        font-size: 16px;
+    }
+
+    .cases__item-btn {
+        font-size: 18px;
+    }
+
+    /* Footer */
+    .footer {
+        padding: 40px 0;
+    }
+
+    .footer__title {
+        font-size: 24px;
+    }
+
+    .footer__text {
+        font-size: 14px;
+    }
+
+    .footer-wrapper__item {
+        font-size: 14px;
+    }
+
+    .footer-wrapper__title {
+        font-size: 16px;
+    }
+
+    .footer-wrapper__consult-btn {
+        display: none;
+    }
+
+    .footer-wrapper__mobile-consult-btn {
+        display: block;
+    }
+
+    /* Modal */
+    .modal__box {
+        padding: 20px 24px;
+    }
+
+    .modal__cross {
+        margin-bottom: 10px;
+    }
+
+    .modal__title {
+        margin-bottom: 6px;
+        font-size: 32px;
+    }
+
+    .modal__text {
+        margin-bottom: 18px;
+    }
+
+    .modal__input, .modal__input::placeholder {
+        font-size: 16px;
+    }
+
+    .modal__btn {
+        font-size: 16px;
+    }
+
+    /* Video-Modal */
+    .video-modal__title {
+        font-size: 30px;
+    }
+
+    .card-modal__title {
+        font-size: 24px;
+    }
+}
+
+@media (max-width: 520px) {
+    /* Hero */
+    .hero-section {
+        padding: 70px 0 40px;
+    }
+
+    .hero__title {
+        margin-bottom: 10px;
+    }
+
+    .hero__text {
+        margin-bottom: 15px;
+    }
+
+    .hero__btns {
+        flex-direction: column;
+    }
+
+    .hero__consult-btn, .hero__question-btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+    /* Card */
+    .cards-section {
+        padding: 40px 0 60px;
+    }
+
+    .cards__inner, .cards-row {
+        gap: 16px;
+    }
+
+    .big-card__title, .card__title {
+        margin-bottom: 10px;
+        font-size: 24px;
+    }
+
+    .big-card__text, .card__text, .big-card__item, .card__item {
+        font-size: 14px;
+    }
+
+    .big-card__list, .card__list {
+        gap: 8px;
+        margin-bottom: 20px;
+    }
+
+    .big-card__btns, .card__btns {
+        gap: 16px
+    }
+
+    .big-card__more-btn, .card__more-btn, .big-card__video-btn, .card__video-btn {
+        font-size: 16px;
+    }
+
+    /* Reviews */
+    .reviews__cards {
+        display: none;
+    }
+
+    .reviews__name {
+        margin-bottom: 16px;
+        font-size: 32px;
+    }
+
+    .reviews__text {
+        margin-bottom: 15px;
+        font-size: 16px;
+    }
+
+    .reviews__btns {
+        flex-direction: column;
+        margin-bottom: 25px;
+        gap: 15px;
+    }
+
+    .reviews__more-btn, .reviews__video-btn {
+        width: 100%;
+    }
+
+    /* Team */
+    .team__title {
+        margin-bottom: 16px;
+        font-size: 30px;
+    }
+
+    /* We */
+    .we-left__title, .we-right__title {
+        font-size: 30px;
+    }
+
+    .we-left__list {
+        gap: 12px;
+    }
+
+    .we-left__item > span, .we-right__text {
+        font-size: 14px;
+    }
+
+    .we-right__form {
+        width: 100%;
+        max-width: 100%;
+        gap: 15px;
+    }
+
+    .we-right__form-wrapper {
+        grid-template-columns: 1fr;
+    }
+
+    .we-right__form-inputs, .we-right__form-btn {
+        width: 100%;
+    }
+
+    .we-right__form-text {
+        margin: 0 auto;
+    }
+
+    /* Cases */
+    .cases-section {
+        padding: 40px 0;
+    }
+
+    .cases__title {
+        margin-bottom: 5px;
+        font-size: 26px;
+    }
+
+    .cases__text {
+        margin-bottom: 20px;
+        font-size: 14px;
+    }
+
+    .cases__item {
+        padding: 0 15px 25px;
+    }
+
+    .cases__item-title {
+        font-size: 20px;
+    }
+
+    .cases__item-text {
+        font-size: 14px;
+    }
+
+    .cases__item-btn {
+        font-size: 16px;
+    }
+
+    /* Footer */
+    .footer__title {
+        font-size: 22px;
+        margin-bottom: 10px;
+    }
+
+    .footer-wrapper {
+        display: none;
+    }
+
+    .footer-mobile-wrapper {
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+        padding: 20px;
+        border-radius: 20px;
+        background-color: #fff;
+    }
+
+    .footer-mobile-wrapper__block, .footer-mobile-wrapper__list {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .footer-mobile-wrapper__title {
+        font-size: 16px;
+    }
+
+    .footer-mobile-wrapper__item {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 14px;
+    }
+
+    .footer-mobile-wrapper__consult-btn {
+        padding: 16px 36px;
+        border-radius: 10px;
+        background: linear-gradient(91.01deg, #FF981E 0%, #FEB62A 100%);
+        color: #fff;
+        font-size: 16px;
+        font-weight: 600;
+    }
+
+    /* Modal */
+    .consult-modal__title {
+        display: none;
+    }
+
+    .consult-modal__mobile-title {
+        display: block;
+        margin-bottom: 4px;
+        font-size: 30px;
+        font-weight: 700;
+    }
+
+    .modal__text {
+        margin-bottom: 14px;
+        font-size: 14px;
+    }
+
+    .modal__form {
+        gap: 8px;
+    }
+
+    .modal__input {
+        font-size: 14px;
+    }
+
+    .video-modal__iframe, .card-modal__iframe {
+        height: 250px;
+    }
+}
+
+@media (max-width: 420px) {
+    /* Hero */
+    .hero-section {
+        padding: 60px 0 30px;
+    }
+
+    .hero__title {
+        font-size: 30px;
+    }
+
+    .hero__text {
+        font-size: 14px;
+    }
+
+    /* Cards */
+    .cards__triggers-more-btn {
+        display: none;
+    }
+    
+    .cards__mobile-more-btn {
+        display: block;
+    }
+
+    /* Reviews */
+    .reviews-section {
+        padding-top: 20px;
+    }
+
+    .reviews__name {
+        margin-bottom: 12px;
+        font-size: 30px;
+    }
+
+    .reviews__text {
+        font-size: 14px;
+    }
+
+    .reviews__btns {
+        gap: 12px;
+    }
+
+    .reviews__next-btn {
+        margin-bottom: 16px;
+    }
+
+    .reviews__next-btn, .reviews__more-btn, .reviews__video-btn {
+        font-size: 16px;
+    }
+
+    /* Team */
+    .team__title {
+        margin-bottom: 12px;
+        font-size: 26px;
+        line-height: 110%;
+    }
+
+    .team__text, .team__item {
+        font-size: 14px;
+    }
+
+    .team__list {
+        padding: 20px 30px;
+    }
+
+    .team__btn {
+        font-size: 16px;
+    }
+
+    /* Cases */
+    .cases__title {
+        font-size: 22px;
+    }
+
+    .cases__list {
+        gap: 15px;
+    }
+
+    .cases__item {
+        padding: 0 10px 20px;
+    }
+}
